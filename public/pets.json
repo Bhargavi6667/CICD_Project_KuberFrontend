@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Max",
+    "breed": "Golden Retriever",
+    "age": 3,
+    "type": "Dog",
+    "image": "https://placedog.net/500?id=1",
+    "description": "Friendly and playful Golden Retriever who loves running in the park."
+  },
+  {
+    "id": 2,
+    "name": "Mittens",
+    "breed": "Persian Cat",
+    "age": 2,
+    "type": "Cat",
+    "image": "/images/dog2.jpg",
+    "description": "Cuddly Persian cat that enjoys naps and soft pillows."
+  },
+  {
+    "id": 3,
+    "name": "Rocky",
+    "breed": "Bulldog",
+    "age": 4,
+    "type": "Dog",
+    "image": "https://placedog.net/500?id=2",
+    "description": "Strong but gentle bulldog, loves chewing toys."
+  },
+  {
+    "id": 4,
+    "name": "Max",
+    "breed": "Siamese Cat",
+    "age": 1,
+    "type": "Cat",
+    "image": "/images/cat1.jpg",
+    "description": "Energetic Siamese cat, always curious and playful."
+  },
+  {
+    "id": 5,
+    "name": "Goldie",
+    "breed": "Goldfish",
+    "age": 1,
+    "type": "Fish",
+    "image": "/images/fish1.jpg",
+    "description": "Shiny goldfish that swims happily in the tank."
+  },
+  {
+    "id": 6,
+    "name": "Bubbles",
+    "breed": "Betta Fish",
+    "age": 2,
+    "type": "Fish",
+    "image": "/images/fish2.jpg",
+    "description": "Colorful Betta fish with flowing fins."
+  },
+  {
+    "id": 7,
+    "name": "Polly",
+    "breed": "Parrot",
+    "age": 4,
+    "type": "Bird",
+    "image": "/images/bird1.jpg",
+    "description": "Talkative parrot who can mimic words and whistles."
+  },
+  {
+    "id": 8,
+    "name": "Sky",
+    "breed": "Budgerigar",
+    "age": 2,
+    "type": "Bird",
+    "image": "/images/rabit1.jpg",
+    "description": "Cheerful little budgie with bright feathers."
+  }
+]

@@ -1,0 +1,152 @@
+/* 🌼 Profile Page Layout */
+.profile-section {
+  min-height: 100vh;
+  background-color: #FFF8E7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  padding: 50px 20px;
+}
+
+/* ✨ Headings */
+.profile-section h2 {
+  color: #FFA559;
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.profile-section h3 {
+  color: #FF914D;
+  margin-top: 40px;
+  font-size: 1.6rem;
+}
+
+/* 🧾 Account Info Box */
+.account-form {
+  background-color: #ffffff;
+  border: 2px solid #FFA559;
+  border-radius: 16px;
+  padding: 30px 40px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 6px 18px rgba(255, 165, 89, 0.25);
+}
+
+.account-form div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.account-form label {
+  font-weight: 600;
+  color: #FFA559;
+  margin-bottom: 6px;
+}
+
+.account-form input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #FFA559;
+  background-color: #FFF8E7;
+  color: #333;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.account-form input:focus {
+  border-color: #ff9433;
+  box-shadow: 0 0 5px rgba(255, 165, 89, 0.4);
+  background-color: #fff;
+}
+
+/* 🐾 Adopted Pets Section */
+.pets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 25px;
+  padding: 0 30px;
+  width: 100%;
+  justify-items: center;
+}
+
+/* 🐶 Pet Card */
+.pet-card {
+  background-color: #fff;
+  border: 2px solid #FFA559;
+  border-radius: 16px;
+  box-shadow: 0 6px 14px rgba(255, 165, 89, 0.25);
+  overflow: hidden;
+  text-align: center;
+  width: 100%;
+  max-width: 260px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pet-card:hover {
+  transform: scale(1.04);
+  box-shadow: 0 10px 20px rgba(255, 165, 89, 0.35);
+}
+
+/* 🐕 Square Pet Image */
+.pet-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;         /* ✅ Perfect square */
+  object-fit: contain;         /* ✅ Show full image */
+  background-color: #FFF8E7;   /* Soft neutral bg */
+  border-bottom: 2px solid #FFA559;
+  border-radius: 12px 12px 0 0;
+  padding: 8px;
+}
+
+/* 🐾 Pet Info */
+.pet-info {
+  padding: 10px;
+}
+
+.pet-info h4 {
+  color: #FF914D;
+  margin: 5px 0;
+  font-size: 1.1rem;
+}
+
+.pet-info p {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+/* 🚪 Logout Button */
+.logout-btn {
+  margin-top: 40px;
+  padding: 12px 28px;
+  background-color: #FFA559;
+  color: #FFF8E7;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.logout-btn:hover {
+  background-color: #ffb87d;
+  transform: scale(1.03);
+}
+
+/* 📱 Responsive */
+@media (max-width: 480px) {
+  .account-form {
+    padding: 25px;
+  }
+
+  .profile-section h2 {
+    font-size: 1.7rem;
+  }
+
+  .pet-card {
+    max-width: 90%;
+  }
+}

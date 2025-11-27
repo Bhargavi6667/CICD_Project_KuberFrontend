@@ -1,0 +1,111 @@
+/* Header Container */
+.top-bar {
+  background-color: #FFA559;
+  color: #FFF8E7;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Logo Styling */
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #FFF8E7;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* Navigation Menu */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Nav Links */
+.nav-menu a {
+  color: #FFF8E7;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-menu a:hover {
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Auth Buttons */
+.nav-btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Login Button */
+.login-btn {
+  background-color: transparent;
+  border: 2px solid #FFF8E7;
+  color: #FFF8E7;
+}
+
+.login-btn:hover {
+  background-color: #FFF8E7;
+  color: #FFA559;
+}
+
+/* Signup Button */
+.signup-btn {
+  background-color: #FFF8E7;
+  color: #FFA559;
+  border: 2px solid #FFF8E7;
+}
+
+.signup-btn:hover {
+  background-color: transparent;
+  color: #FFF8E7;
+}
+
+/* Profile Button */
+.profile-btn {
+  background-color: #795400;
+  color: #FFA559;
+  border-radius: 20px;
+  padding: 8px 14px;
+}
+
+.profile-btn:hover {
+  background-color: #ffd4a3;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .top-bar {
+    flex-direction: column;
+    padding: 12px 5%;
+  }
+
+  .nav-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+  }
+}

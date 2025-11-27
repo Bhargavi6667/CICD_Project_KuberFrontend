@@ -1,0 +1,75 @@
+.page-section {
+  background-color: #FFF8E7;
+  min-height: 100vh;
+  padding: 50px 10%;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Heading Styles */
+.page-section h4,
+.page-section h5 {
+  color: #FFA559;
+  font-weight: 600;
+  text-align: left;
+}
+
+/* Paragraph Typography */
+.page-section p {
+  margin-top: 10px;
+  font-size: 1.05rem;
+  color: #444;
+}
+
+/* List Styling */
+.MuiList-root {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(255, 165, 89, 0.3);
+  padding: 15px 20px;
+  margin-top: 15px;
+}
+
+.MuiListItem-root {
+  border-bottom: 1px solid rgba(255, 165, 89, 0.2);
+}
+
+.MuiListItem-root:last-child {
+  border-bottom: none;
+}
+
+.MuiListItemText-primary {
+  color: #333;
+  font-size: 1rem;
+}
+
+/* Highlight bold text */
+b {
+  color: #FFA559;
+}
+
+/* Add subtle hover for list items */
+.MuiListItem-root:hover {
+  background-color: #FFF3E6;
+  transition: background-color 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .page-section {
+    padding: 35px 6%;
+  }
+
+  .page-section h4 {
+    font-size: 1.6rem;
+  }
+
+  .page-section h5 {
+    font-size: 1.2rem;
+  }
+
+  .page-section p {
+    font-size: 0.95rem;
+  }
+}
